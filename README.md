@@ -1,5 +1,7 @@
 # Awesome Robot Models and Policies
 
+**Website directory:** [Browse on RoboGoGoGo](https://robogogogo.com/resource/robomodels/).
+
 A curated guide to robot policies, imitation-learning methods, learned world models and supporting perception models. Entries distinguish released weights from implementations that require training.
 
 **21 curated projects and resources.** Last source review: **2 December 2026**.
