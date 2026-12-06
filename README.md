@@ -4,7 +4,7 @@
 
 A curated guide to robot policies, imitation-learning methods, learned world models and supporting perception models. Entries distinguish released weights from implementations that require training.
 
-**21 curated projects and resources.** Last source review: **2 December 2026**.
+**22 curated projects and resources.** Baseline source review: **2 December 2026**; new observation-model artifacts checked **6 December 2026**.
 
 Match cameras, state fields, action space, control frequency and normalization to the checkpoint. Cross-robot pretraining does not establish compatibility with every robot. Code, weights and inherited backbones may have different licenses.
 
@@ -72,6 +72,7 @@ Match cameras, state fields, action space, control frequency and normalization t
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [World-as-Prompt](https://github.com/EmbodiedCity/WAP.code) | Observation translation for frozen robot policies; the released model generates camera views rather than motor actions. | **Released weights** · [38B model card](https://huggingface.co/EmbodiedCity/WAP) lists Apache-2.0 weights. The inspected inference repository has no root license file; code reuse terms need confirmation. Reference/depth inputs, inherited components and per-query latency remain part of deployment. |
 | [FoundationPose](https://github.com/NVlabs/FoundationPose) | Object pose estimation and tracking for manipulation perception. | **Released weights** · **Custom terms** · [weight folder](https://drive.google.com/drive/folders/1DFezOAD0oD1BblsXVxqDsl8fj0qzB82i). [NVIDIA custom terms](https://github.com/NVlabs/FoundationPose/blob/main/LICENSE); do not assume an OSI-approved license. |
 
 ## From a checkpoint to a robot experiment
