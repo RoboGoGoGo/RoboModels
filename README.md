@@ -10,6 +10,8 @@ Match cameras, state fields, action space, control frequency and normalization t
 
 **Availability:** **Released weights** links to publisher checkpoints or their index; **Training code** identifies a learning implementation. **Gated dependency** requires separate access; **Custom terms** flags a separate license review. Linked releases have not been downloaded or run by this directory.
 
+**Evaluation tip.** Before comparing two checkpoints, verify the camera order, state features, action scaling, control frequency and robot embodiment. Save the exact model revision with the results. An action vector of the expected length can still command the wrong motion.
+
 ## Contents
 
 - [Robot policies with released checkpoints](#robot-policies-with-released-checkpoints)
