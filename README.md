@@ -4,6 +4,14 @@
 
 A curated guide to robot policies, imitation-learning methods, learned world models and supporting perception models. Entries distinguish released weights from implementations that require training.
 
+This is the broad model index. For deeper comparisons, exact source revisions,
+artifact availability and per-project reviews, see
+[RoboVLA](https://github.com/RoboGoGoGo/RoboVLA) for vision-language-action models
+and [RoboWMA](https://github.com/RoboGoGoGo/RoboWMA) for world/action modeling and
+planning. These focused catalogs welcome additions and corrections through their
+contribution guides. Representative entries remain here for discovery across
+model families.
+
 **23 curated projects and resources.** Baseline source review: **2 December 2026**; new observation-model artifacts checked **6 December 2026**; SenseNova robot-agent checkpoints checked **7 December 2026**.
 
 Match cameras, state fields, action space, control frequency and normalization to the checkpoint. Cross-robot pretraining does not establish compatibility with every robot. Code, weights and inherited backbones may have different licenses.
@@ -89,6 +97,8 @@ Match cameras, state fields, action space, control frequency and normalization t
 A released checkpoint is a useful starting artifact. Success on an unfamiliar task, robot or environment needs independent evidence. For learning frameworks rather than particular models, see RoboTools; for data, see RoboData.
 
 ## Related directories
+
+[RoboVLA](https://github.com/RoboGoGoGo/RoboVLA) (vision-language-action models) · [RoboWMA](https://github.com/RoboGoGoGo/RoboWMA) (world models and actions) · [RoboHands](https://github.com/RoboGoGoGo/RoboHands) (dexterous manipulation) · [RoboSensors](https://github.com/RoboGoGoGo/RoboSensors) (sensing and calibration) · [RoboSim2Real](https://github.com/RoboGoGoGo/RoboSim2Real) (transfer) · [RoboDeploy](https://github.com/RoboGoGoGo/RoboDeploy) (inference and deployment)
 
 [RoboLabs](https://github.com/RoboGoGoGo/RoboLabs) (research labs and startups) · [RoboData](https://github.com/RoboGoGoGo/RoboData) (datasets and formats) · [RoboSim](https://github.com/RoboGoGoGo/RoboSim) (simulation environments) · [RoboBench](https://github.com/RoboGoGoGo/RoboBench) (benchmarks and tasks) · [RoboHardware](https://github.com/RoboGoGoGo/RoboHardware) (hardware designs) · [RoboTools](https://github.com/RoboGoGoGo/RoboTools) (software tools) · [RoboTeleop](https://github.com/RoboGoGoGo/RoboTeleop) (teleoperation and collection)
 
