@@ -101,3 +101,10 @@ The review date records source inspection. Entries are discovery resources, not 
 ## License
 
 The original directory text is available under the [MIT license](LICENSE). Listed projects, model weights, hardware designs, datasets and other artifacts retain their own licenses.
+
+## Licensing of original work
+
+Original software is available under [Apache-2.0](LICENSE-APACHE); original
+documentation and media are available under [CC BY 4.0](LICENSE-CONTENT).
+See [LICENSING.md](LICENSING.md) for scope, existing licenses and third-party
+exceptions.
